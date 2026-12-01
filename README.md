@@ -42,7 +42,7 @@ reach_me:  ahmadfaizinaminrpl2@gmail.com
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,docker,nginx,linux,git,github,gitlab,postman,insomnia&theme=dark&perline=12" alt="stack" />
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,docker,linux,git,github,gitlab,postman,insomnia&theme=dark&perline=11" alt="stack" />
 
 </div>
 
