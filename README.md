@@ -42,7 +42,8 @@ reach_me:  ahmadfaizinaminrpl2@gmail.com
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,docker,linux,git,github,gitlab,postman,insomnia&theme=dark&perline=11" alt="stack" />
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,docker,linux,git,github,gitlab,postman&theme=dark&perline=10" alt="stack" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/insomnia/insomnia-original.svg" width="48" height="48" alt="insomnia" />
 
 </div>
 
