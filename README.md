@@ -66,12 +66,17 @@ reach_me:  ahmadfaizinaminrpl2@gmail.com
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b><img src="logo.jpeg" /> <a href="https://github.com/Donasi-DonDu/api-dondu">DonDu (api-dondu)</a></b><br/>
+      <a href="https://github.com/Donasi-DonDu/api-dondu">
+        <img src="logo.jpeg" width="28" align="absmiddle" alt="Logo DonDu" />
+        <b>DonDu (api-dondu)</b>
+      </a><br/>
       <sub>Backend REST API aplikasi penggalangan dana & donasi digital uang dan barang.</sub><br/><br/>
-      <img src="https://img.shields.io/badge/-Laravel-1A1B2E?style=flat-square&labelColor=1A1B2E&color=A78BFA" />
-      <img src="https://img.shields.io/badge/-MySQL-1A1B2E?style=flat-square&labelColor=1A1B2E&color=67E8F9" />
+      <img src="https://img.shields.io/badge/-Laravel-1A1B2E?style=flat-square&labelColor=1A1B2E&color=A78BFA" alt="Laravel" />
+      <img src="https://img.shields.io/badge/-MySQL-1A1B2E?style=flat-square&labelColor=1A1B2E&color=67E8F9" alt="MySQL" />
     </td>
+  </tr>
 </table>
+
 
 <br/>
 
