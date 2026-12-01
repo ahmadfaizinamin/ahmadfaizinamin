@@ -87,8 +87,6 @@ reach_me:  ahmadfaizinaminrpl2@gmail.com
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadfaizinamin&bg_color=0F0C29&color=C7D2FE&line=A78BFA&point=67E8F9&area=true&area_color=302B63&hide_border=false&border_color=ffffff1f&radius=16" alt="contribution graph" />
-
 </div>
 
 <br/>
