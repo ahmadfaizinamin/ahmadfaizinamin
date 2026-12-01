@@ -66,7 +66,7 @@ reach_me:  ahmadfaizinaminrpl2@gmail.com
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/Donasi-DonDu/api-dondu">
+      <a href="https://github.com/Donasi-DonDu/api-dondu" style="text-decoration: none;">
         <img src="logo.jpeg" width="28" align="absmiddle" alt="Logo DonDu" />
         <b>DonDu (api-dondu)</b>
       </a><br/>
