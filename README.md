@@ -79,7 +79,6 @@ reach_me:  ahmadfaizinaminrpl2@gmail.com
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmadfaizinamin&show_icons=true&hide_border=false&border_color=ffffff1f&border_radius=16&bg_color=ffffff0a&title_color=A78BFA&text_color=C7D2FE&icon_color=67E8F9&ring_color=A78BFA&include_all_commits=true" alt="stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadfaizinamin&layout=compact&hide_border=false&border_color=ffffff1f&border_radius=16&bg_color=ffffff0a&title_color=A78BFA&text_color=C7D2FE&langs_count=6&hide=html,css,less" alt="top languages" />
 
 <br/>
