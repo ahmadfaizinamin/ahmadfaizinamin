@@ -13,7 +13,6 @@
 
 <br/><br/>
 
-[![Email](https://img.shields.io/badge/-Email-1A1B2E?style=flat-square&logo=gmail&logoColor=A78BFA&labelColor=1A1B2E)](mailto:ahmadfaizinaminrpl2@gmail.com)
 [![GitHub](https://img.shields.io/badge/-GitHub-1A1B2E?style=flat-square&logo=github&logoColor=E0E7FF&labelColor=1A1B2E)](https://github.com/ahmadfaizinamin)
 ![Views](https://komarev.com/ghpvc/?username=ahmadfaizinamin&label=views&color=302B63&style=flat-square&labelColor=1A1B2E)
 
